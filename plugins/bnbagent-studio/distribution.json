@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "plugin": {
     "name": "bnbagent-studio",
-    "version": "0.0.16"
+    "version": "0.0.17"
   },
   "compatibility": {
-    "bag": ">=0.0.16",
-    "cliVersion": "0.0.16"
+    "bag": ">=0.0.17",
+    "cliVersion": "0.0.17"
   },
   "source": {
     "repository": "https://github.com/bnb-chain/bnbagent-studio",
-    "commit": "335ec62a81a15e03261f3b3da56fffeed685c3f5",
+    "commit": "895d39c622be039b8e8c72367c0c62424767a1b5",
     "path": "packages/studio-cli/skills"
   },
   "payload": {
     "root": "skills/bnbagent-studio",
-    "sha256": "0647afb9e1183975a04a2b3cbb91e5ceacfeb685c79e4637e9dc78c024c73e54",
+    "sha256": "49896fe4d3921e88f3967ef6ca9800eaf9ce735a821c131dc9a52fa325df9cd3",
     "files": [
       {
         "path": "SKILL.md",
-        "sha256": "be008794704c1cdd2b35a2280580ad17f2e68297d26b0625e56493e521cfc63d"
+        "sha256": "c5c93643c0226eba20097690abb0145d91f0f8684da4673b1173f7fb460418d5"
       },
       {
         "path": "references/bnbagent-studio-adding-to-project.md",
@@ -31,7 +31,7 @@
       },
       {
         "path": "references/bnbagent-studio-buying-via-8183.md",
-        "sha256": "7d2d482fa37e36672002aa40e66c317703920f0488240f4e404a2b7266f7d49e"
+        "sha256": "6194c37b7f15bfb9e971212c03ba92f31add7384691d51ec1cb5ebdba3d9d6f5"
       },
       {
         "path": "references/bnbagent-studio-buying-via-mpp.md",
@@ -42,8 +42,12 @@
         "sha256": "f8572f0c45d1e4441aa9bc0f0f88a3da54930868b51287c117658485f64850f0"
       },
       {
+        "path": "references/bnbagent-studio-integrations.md",
+        "sha256": "5ee124668d7822bbed73ea2b0d5997429a265d14e955ba3078484efa6aa668ad"
+      },
+      {
         "path": "references/bnbagent-studio-operating.md",
-        "sha256": "1157cdccc9cb10cd8fd512aa1395e683e8566e4ee1b8243c6555d99303259a66"
+        "sha256": "77620c6ca4c065a472d524337078ded48110e324f75aad11546dc99d42bc39f4"
       },
       {
         "path": "references/bnbagent-studio-scaffolding-agent.md",
@@ -55,7 +59,7 @@
       },
       {
         "path": "references/bnbagent-studio-selling-via-b402.md",
-        "sha256": "73f9954d61f13e1f446a72441ae08ce6d434f649b6974a8d3c9758376f4886f1"
+        "sha256": "d23d8f4de47a653e730640af69287ddb8275b7ab255e2793e8962b3c1df1c475"
       },
       {
         "path": "references/bnbagent-studio-use-aws-agentcore.md",
@@ -63,11 +67,11 @@
       },
       {
         "path": "references/bnbagent-studio-use-azure-foundry.md",
-        "sha256": "a49f20d171fbfab4824d11caf26b36dc1c6f1f669a9e5df8fbc41bb559f2ddcc"
+        "sha256": "e74f09562e263867a43006d92308eed1e9a5fb04d1193e42e96f7ad75b48c9e9"
       },
       {
         "path": "references/bnbagent-studio-use-bnb-trial.md",
-        "sha256": "ffaf27cee308617f33e6e076bcafa7ed9e643162719a35d8344038b2b624d81d"
+        "sha256": "92de0ddb03f0e8c7d49b4bdfe5f1d96b15cbff922db26f36742e953456d6fea9"
       },
       {
         "path": "references/bnbagent-studio-use-createos.md",

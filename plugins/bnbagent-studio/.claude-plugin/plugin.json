@@ -1,6 +1,6 @@
 {
   "name": "bnbagent-studio",
-  "version": "0.0.16",
+  "version": "0.0.17",
   "description": "Build, run, diagnose, deploy, and monetize BNB Chain seller agents with bag.",
   "author": {
     "name": "BNB Chain"
